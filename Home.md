@@ -3,7 +3,7 @@
 ### How-to:
 * [Release a change](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/How-to:-Release-a-change)
 * [Re-generate lock files](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/How-to:-regenerate-lock-files)
-* Develop with Internet Explorer 11
+* [Develop with Internet Explorer 11](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/How-to:-develop-with-Internet-Explorer-11-or-Edge)
 
 ### Common issues:
 * I've checked out a repo, and gulp is crashing
