@@ -11,6 +11,6 @@
 * [I've checked out a repo, and gulp is crashing](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/Problem:-Gulp-is-crashing)
 * [cla-bot is failing, but with no message](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/Problem:-cla-bot-is-failing-without-printing-a-message)
 * [cla-bot is complaining that I haven't signed a CLA when I have!](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/Problem:-cla-bot-status-is-out-of-date)
-* Travis is complaining about gulp-sass
+* [Travis is complaining about gulp-sass](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/Problem:-travis-fails-when-building-gulp-sass)
 * Travis is complaining about Safari timeouts
 * I've released a change, but it's not showing up on predix-ui.com
