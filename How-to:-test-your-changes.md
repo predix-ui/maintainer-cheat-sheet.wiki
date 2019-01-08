@@ -20,6 +20,6 @@ export SAUCE_ACCESS_KEY=your_access_key_goes_here
 
 wct --plugin sauce --skip-plugin local
 ```
-_(bug Evan or Aron if you don't have a saucelabs account)_
+_(bug Evan or Aron if you don't have a saucelabs username and access token)_
 
 This uses `polymer-serve` behind the scenes and will auto transpile changes for you.
