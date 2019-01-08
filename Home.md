@@ -13,4 +13,4 @@
 * [cla-bot is complaining that I haven't signed a CLA when I have!](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/Problem:-cla-bot-status-is-out-of-date)
 * [Travis is complaining about gulp-sass](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/Problem:-travis-fails-when-building-gulp-sass)
 * [Travis is complaining about Safari timeouts](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/Problem:-travis-saucelabs-is-complaining-about-Safari-timeouts)
-* I've released a change, but it's not showing up on predix-ui.com
+* [I've released a change, but it's not showing up on predix-ui.com](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/Problem:-change-is-not-visible-on-predix-ui.com)
