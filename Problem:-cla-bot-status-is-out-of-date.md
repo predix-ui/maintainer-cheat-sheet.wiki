@@ -12,5 +12,5 @@ To manually trigger cla-bot, add a comment to your PR:
 
 Ok, run through this checklist:
 * If there are multiple contributors to a PR (determined by commit authors), they must ALL sign the CLA. Make sure they've done that.
-* Does your github username have any capital letters? There's a bug with the CLA form where it lower-cases usernames when writing CLA status. You will need to request forgery to fix that (ask the general channel for help).
+* Does your github username have any capital letters? There's a bug with the CLA form where it lower-cases usernames when writing CLA status. You will need to modify the form input with your username to fix that (ask the general channel for help if needed).
 * Click the **Details** link in the Checks area next to clabot to get a detailed error.
