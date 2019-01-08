@@ -2,7 +2,7 @@
 
 ### How-to:
 * [Release a change](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/How-to:-Release-a-change)
-* Re-generate lock files
+* [Re-generate lock files](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/How-to:-regenerate-lock-files)
 * Develop with Internet Explorer 11
 
 ### Common issues:
