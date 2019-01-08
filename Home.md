@@ -1,6 +1,7 @@
 # Table of contents
 
 ### How-to:
+* [Get started on a repo](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/How-to:-get-started-on-a-repo)
 * [Release a change](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/How-to:-Release-a-change)
 * [Re-generate lock files](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/How-to:-regenerate-lock-files)
 * [Develop with Internet Explorer 11](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/How-to:-develop-with-Internet-Explorer-11-or-Edge)
