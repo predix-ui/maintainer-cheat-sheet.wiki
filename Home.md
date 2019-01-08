@@ -9,7 +9,7 @@
 
 ### Common issues:
 * [I've checked out a repo, and gulp is crashing](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/Problem:-Gulp-is-crashing)
-* cla-bot is failing, but with no message
+* [cla-bot is failing, but with no message](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/Problem:-cla-bot-is-failing-without-printing-a-message)
 * cla-bot is complaining that I haven't signed a CLA when I have!
 * Travis is complaining about gulp-sass
 * Travis is complaining about Safari timeouts
