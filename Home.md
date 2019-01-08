@@ -1,7 +1,7 @@
 # Table of contents
 
 ### How-to:
-* Release a change
+* [Release a change](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/How-to:-Release-a-change)
 * Re-generate lock files
 * Develop with Internet Explorer 11
 
