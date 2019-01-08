@@ -8,7 +8,7 @@
 * [Develop with Internet Explorer 11](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/How-to:-develop-with-Internet-Explorer-11-or-Edge)
 
 ### Common issues:
-* I've checked out a repo, and gulp is crashing
+* [I've checked out a repo, and gulp is crashing](https://github.com/predix-ui/maintainer-cheat-sheet/wiki/Problem:-Gulp-is-crashing)
 * cla-bot is failing, but with no message
 * cla-bot is complaining that I haven't signed a CLA when I have!
 * Travis is complaining about gulp-sass
