@@ -1,8 +1,4 @@
-Say you have a bug that is only reproducible on Internet Explorer 11 or Edge:
-
-![](https://i.imgur.com/1BH123a.jpg?fb)
-
-There are two things you need to do to be productive:
+Say you have a bug that is only reproducible on Internet Explorer 11 or Edge, there are two things you need to do to be productive:
 
 * Most of the time, transpilation is required, as components commonly use ES6 features unavailable to IE11.
 * You need a VM that has Internet Explorer 11 and Edge.
